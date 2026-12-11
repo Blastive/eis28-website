@@ -12,7 +12,7 @@
     :root{--m:#611432;--cream:#F0EBE3;--cl:#F7F4EF;--white:#ffffff;--ch:#1a1a1a;--mx:#1B4D8E;--border:rgba(97,20,50,.1);--text-muted:#999;--gold:#611432}
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:'Montserrat',sans-serif;color:var(--ch);background:var(--white);overflow-x:hidden}
-    h1,h2,h3,h4,h5{font-family:'Times New Roman',Times,serif;letter-spacing:-.025em;font-weight:700}
+    h1,h2,h3,h4,h5{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-weight:600}
     ::selection{background:var(--m);color:#fff}
 
     /* NAV (transparent -> blur on scroll) */
@@ -69,7 +69,7 @@
     .ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
     .ed-grid.reverse{direction:rtl}.ed-grid.reverse>*{direction:ltr}
     .ed-label{font-family:'Montserrat',sans-serif;font-size:.58rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--m);opacity:.5;margin-bottom:.4rem}
-    .ed-title{font-family:'Times New Roman',Times,serif;letter-spacing:-.035em;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:700;line-height:1.15;margin-bottom:1.5rem;color:var(--ch)}
+    .ed-title{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:600;line-height:1.15;margin-bottom:1.5rem;color:var(--ch)}
     .ed-body{font-family:'Montserrat',sans-serif;font-size:.88rem;line-height:1.95;color:#555;font-weight:400}
     .ed-img-wrap{position:relative}
     .ed-img-main{width:100%;border-radius:4px;aspect-ratio:4/5;object-fit:contain;display:block;opacity:.75}
@@ -80,7 +80,7 @@
 
     /* Maxixe */
     .maxixe-sec{background:var(--m);color:#fff;padding:5rem 0;text-align:center}
-    .maxixe-sec h2{font-family:'Times New Roman',Times,serif;letter-spacing:-.035em;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;margin-bottom:1.5rem}
+    .maxixe-sec h2{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:600;margin-bottom:1.5rem}
     .maxixe-sec p{font-family:'Montserrat',sans-serif;font-size:.88rem;line-height:2;color:rgba(255,255,255,.8);font-weight:400}
     .maxixe-sec .closing{font-family:'Montserrat',sans-serif;font-style:italic;color:rgba(255,255,255,.4);margin-top:2rem;font-size:.85rem}
 
@@ -94,18 +94,18 @@
     .evt-card.next{border:2px solid var(--m)}
     .evt-icon{width:38px;height:38px;margin:0 auto .6rem;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(97,20,50,.06)}
     .evt-icon svg{width:18px;height:18px;stroke:var(--m);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-    .evt-name{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-weight:700;font-size:.95rem;color:var(--m);margin-bottom:.2rem}
+    .evt-name{font-family:'Montserrat',sans-serif;letter-spacing:0;font-weight:600;font-size:.95rem;color:var(--m);margin-bottom:.2rem}
     .evt-date{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:.8rem}
     .evt-countdown{display:flex;gap:.5rem;justify-content:center}
     .evt-cd-item{text-align:center}
     .evt-cd-num{font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--ch);line-height:1}
     .evt-cd-unit{font-family:'Montserrat',sans-serif;font-size:.42rem;letter-spacing:.12em;text-transform:uppercase;color:#bbb;margin-top:.15rem}
-    .evt-passed-text{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-size:.78rem;color:var(--m);opacity:.5}
+    .evt-passed-text{font-family:'Montserrat',sans-serif;letter-spacing:0;font-size:.78rem;color:var(--m);opacity:.5}
 
     section.std{padding:5.5rem 0}
     .wrap{max-width:1200px;margin:0 auto;padding:0 2rem}
     .sh{display:flex;align-items:baseline;justify-content:space-between;padding-bottom:.7rem;margin-bottom:2.5rem;flex-wrap:wrap;gap:.5rem;border-bottom:1.5px solid var(--border)}
-    .sh h2{font-family:'Times New Roman',Times,serif;letter-spacing:-.035em;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;color:var(--m)}
+    .sh h2{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:600;color:var(--m)}
     .sh-m{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--m);opacity:.4}
 
     /* TIMELINE */
@@ -117,7 +117,7 @@
     .ti::before{content:'';position:absolute;left:-2rem;top:.35rem;width:9px;height:9px;border-radius:50%;background:var(--m);transform:translateX(-3.5px) scale(0);transition:transform .4s cubic-bezier(.34,1.56,.64,1) .2s}
     .ti.vis::before{transform:translateX(-3.5px) scale(1)}
     .td{font-family:'Montserrat',sans-serif;font-size:.58rem;color:var(--mx);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-    .ti h5{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-weight:700;font-size:1.05rem;margin:.2rem 0}
+    .ti h5{font-family:'Montserrat',sans-serif;letter-spacing:0;font-weight:600;font-size:1.05rem;margin:.2rem 0}
     .ti p{font-family:'Montserrat',sans-serif;font-size:.78rem;color:var(--text-muted);margin:0}
 
     /* OFFICERS */
@@ -155,10 +155,10 @@
     .oc:hover .op{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
     .oph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f7f0eb 0%,#e8ddd5 100%)}
     .oph svg{width:32px;height:32px}
-    .ini{font-family:'Times New Roman',Times,serif;letter-spacing:-.025em;font-weight:700;font-size:1.8rem;color:var(--m);opacity:.55;user-select:none}
+    .ini{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-weight:600;font-size:1.8rem;color:var(--m);opacity:.55;user-select:none}
     .ini-lg{font-size:2.8rem}
     .ob{position:absolute;top:.4rem;left:.4rem;background:var(--m);color:#fff;font-family:'Montserrat',sans-serif;font-size:.48rem;font-weight:700;padding:.12rem .4rem;border-radius:3px}
-    .on{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-weight:700;font-size:.85rem;margin-bottom:.1rem}
+    .on{font-family:'Montserrat',sans-serif;letter-spacing:0;font-weight:600;font-size:.85rem;margin-bottom:.1rem}
     .or{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--m);opacity:.6;line-height:1.4}
     @media(max-width:991px){.og{grid-template-columns:repeat(4,1fr)}}
     @media(max-width:576px){.og{grid-template-columns:repeat(3,1fr)}}
@@ -167,7 +167,7 @@
     .sponsor-people{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;max-width:500px;margin:0 auto 3rem}
     .sponsor-person{text-align:center}
     .sponsor-person .op{aspect-ratio:3/4;max-width:220px;margin:0 auto .7rem;background:var(--cl);border-radius:6px;overflow:hidden;border:1px solid var(--border)}
-    .sponsor-person .on{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-weight:700;font-size:1rem}
+    .sponsor-person .on{font-family:'Montserrat',sans-serif;letter-spacing:0;font-weight:600;font-size:1rem}
     .sponsor-person .or{font-family:'Montserrat',sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--m);opacity:.6}
     .sponsor-companies{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
     .sponsor-co{background:var(--cl);border-radius:6px;aspect-ratio:3/1;display:flex;align-items:center;justify-content:center;border:1px solid var(--border);transition:transform .3s,box-shadow .3s}
@@ -180,7 +180,7 @@
     .heritage-gallery{position:relative;padding:7rem 0;overflow:hidden;background:var(--cl);min-height:700px}
     .heritage-center{text-align:center;position:relative;z-index:3;max-width:400px;margin:0 auto;padding:2.5rem 2rem;background:rgba(247,244,239,.92);border-radius:8px}
     .heritage-label{font-family:'Montserrat',sans-serif;font-size:.58rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--m);opacity:.4;margin-bottom:.5rem}
-    .heritage-title{font-family:'Times New Roman',Times,serif;letter-spacing:-.035em;font-size:clamp(2rem,4.5vw,3rem);font-weight:700;line-height:1.15;margin-bottom:1.2rem;color:var(--ch)}
+    .heritage-title{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(2rem,4.5vw,3rem);font-weight:600;line-height:1.15;margin-bottom:1.2rem;color:var(--ch)}
     .heritage-desc{font-family:'Montserrat',sans-serif;font-size:.85rem;line-height:1.9;color:#666;margin-bottom:1.5rem}
     .heritage-btn{display:inline-block;padding:.7rem 2.5rem;background:var(--m);color:#fff;border-radius:4px;font-family:'Montserrat',sans-serif;font-size:.65rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:transform .3s,box-shadow .3s}
     .heritage-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(97,20,50,.2);color:#fff}
@@ -206,7 +206,7 @@
     /* GALLERY PAGE */
     .eb{margin-bottom:3.5rem}.eb:last-child{margin-bottom:0}
     .eh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1rem;flex-wrap:wrap;gap:.5rem}
-    .et{font-family:'Times New Roman',Times,serif;letter-spacing:-.025em;font-size:clamp(1.2rem,3vw,1.6rem);font-weight:700;color:var(--m)}
+    .et{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(1.2rem,3vw,1.6rem);font-weight:600;color:var(--m)}
     .em{font-family:'Montserrat',sans-serif;font-size:.52rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#bbb}
     .el{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--m);text-decoration:none;border-bottom:1.5px solid var(--m);padding-bottom:2px;transition:opacity .3s}
     .el:hover{opacity:.5}
@@ -219,7 +219,7 @@
 
     /* SUBMIT CTA */
     .submit-cta{background:var(--m);padding:4rem 0;text-align:center;color:#fff;position:relative;overflow:hidden}
-    .submit-cta h3{font-family:'Times New Roman',Times,serif;letter-spacing:-.025em;font-size:1.6rem;font-weight:700;margin-bottom:.6rem}
+    .submit-cta h3{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:1.6rem;font-weight:600;margin-bottom:.6rem}
     .submit-cta p{font-family:'Montserrat',sans-serif;font-size:.85rem;opacity:.5;max-width:400px;margin:0 auto 1.5rem}
     .submit-btn{display:inline-block;padding:.7rem 2rem;background:#fff;color:var(--m);border-radius:4px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.75rem;text-decoration:none;letter-spacing:.08em;transition:transform .3s,box-shadow .3s}
     .submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.12);color:var(--m)}
@@ -232,7 +232,7 @@
     .shop-card-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(97,20,50,.82),rgba(97,20,50,.92))}
     .shop-card-content{position:relative;z-index:2;padding:2rem;color:#fff;width:100%}
     .shop-card-tag{display:inline-block;border:1px solid rgba(255,255,255,.3);padding:.2rem .8rem;border-radius:100px;font-family:'Montserrat',sans-serif;font-size:.5rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.8rem}
-    .shop-card-content h3{font-family:'Times New Roman',Times,serif;letter-spacing:-.025em;font-size:1.4rem;font-weight:700;margin-bottom:.3rem}
+    .shop-card-content h3{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:1.4rem;font-weight:600;margin-bottom:.3rem}
     .shop-card-content p{font-family:'Montserrat',sans-serif;font-size:.78rem;opacity:.55;margin-bottom:1rem}
     .shop-card-btn{display:inline-block;padding:.5rem 1.5rem;background:#fff;color:var(--m);border-radius:4px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.06em;text-decoration:none;transition:opacity .2s}
     .shop-card-btn:hover{opacity:.9}
@@ -241,7 +241,7 @@
     /* PAGE BANNER */
     .pg-banner{background:var(--m);padding:7rem 0 3.5rem;text-align:center;color:#fff}
     .pg-banner .pbe{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:500;letter-spacing:.4em;text-transform:uppercase;opacity:.4;margin-bottom:.6rem}
-    .pg-banner h1{font-family:'Times New Roman',Times,serif;letter-spacing:-.035em;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:700}
+    .pg-banner h1{font-family:'Montserrat',sans-serif;letter-spacing:-.01em;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:600}
     .pg-banner p{font-family:'Montserrat',sans-serif;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;opacity:.4;margin-top:.6rem}
 
     /* FOOTER */
@@ -275,7 +275,7 @@
     .go-top{position:sticky;top:0;background:var(--m);padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;z-index:10}
     .go-back{background:none;border:none;color:#fff;font-family:'Montserrat',sans-serif;font-size:.78rem;font-weight:500;cursor:pointer;display:flex;align-items:center;gap:.4rem;letter-spacing:.06em}
     .go-back:hover{opacity:.6}
-    .go-title{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;color:#fff;font-size:1.1rem;font-weight:700}
+    .go-title{font-family:'Montserrat',sans-serif;letter-spacing:0;color:#fff;font-size:1.1rem;font-weight:600}
     .go-count{font-family:'Montserrat',sans-serif;color:rgba(255,255,255,.5);font-size:.65rem}
     .go-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.7rem;padding:1.5rem;max-width:1200px;margin:0 auto}
     .go-img{aspect-ratio:1;border-radius:6px;overflow:hidden;cursor:pointer;background:var(--cl);transition:transform .3s;border:1px solid var(--border)}
@@ -283,7 +283,7 @@
     .go-img img{width:100%;height:100%;object-fit:cover}
     .go-loading{font-family:'Montserrat',sans-serif;text-align:center;padding:4rem;color:#999;font-size:.82rem}
     .go-empty{text-align:center;padding:4rem}
-    .go-empty p{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-size:1.1rem;color:var(--m);margin-bottom:.5rem}
+    .go-empty p{font-family:'Montserrat',sans-serif;letter-spacing:0;font-size:1.1rem;color:var(--m);margin-bottom:.5rem}
     .go-empty span{font-family:'Montserrat',sans-serif;font-size:.75rem;color:#aaa}
 
     /* LIGHTBOX */
@@ -445,7 +445,7 @@
     .ann-card{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;background:var(--cl);border:1px solid var(--border);border-left:4px solid var(--m);border-radius:8px;padding:1.5rem 1.75rem;transition:transform .4s,box-shadow .4s}
     .ann-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.06)}
     .ann-tag{font-family:'Montserrat',sans-serif;font-size:.55rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--m);opacity:.55;margin-bottom:.35rem}
-    .ann-title{font-family:'Times New Roman',Times,serif;letter-spacing:-.012em;font-size:1.25rem;font-weight:700;color:var(--m);margin-bottom:.35rem}
+    .ann-title{font-family:'Montserrat',sans-serif;letter-spacing:0;font-size:1.25rem;font-weight:600;color:var(--m);margin-bottom:.35rem}
     .ann-text{font-family:'Montserrat',sans-serif;font-size:.85rem;line-height:1.6;color:var(--ch);opacity:.75;max-width:620px;margin:0}
     @media(max-width:576px){.ann{padding:3.5rem 0 2rem}.ann-card{padding:1.25rem}.ann-btn{width:100%;text-align:center}}
   </style>
@@ -581,7 +581,7 @@
     </div></section>
 
     <section class="std" style="background:var(--white)"><div class="wrap">
-      <div class="sh reveal"><h2>Grade Officers</h2><span class="sh-m">27 Leaders</span></div>
+      <div class="sh reveal"><h2>Grade Officers</h2><span class="sh-m">26 Leaders</span></div>
       <div class="og" id="oGrid"></div>
     </div></section>
   </div>
@@ -732,7 +732,7 @@
 
     const ps=''; // initials used instead
 
-    // Officers (27 — no Kiyotaka, Patsupa→Khatisak)
+    // Officers (26 — no Kiyotaka, Patsupa→Khatisak)
     const all=[
       ['Mark Jayson','President','#001'],['Seoeun','Vice President','#002'],
       ['Weerapatra','Secretary','#003'],['Prae','Treasurer','#004'],
@@ -744,12 +744,11 @@
       ['Ariyapas','Parade Manager 2','#015'],['Mark Jayson','Main Artist','#016'],
       ['Hyojoo','Artist 2','#017'],['Valerie','Artist 3','#018'],
       ['Pirinyanan','Artist 4','#019'],['Krit','Event Coordinator 1','#020'],
-      ['Inthanon','Event Coordinator 2','#021'],['Aggeliki','Event Coordinator 3','#022'],
-      ['Vichanan','Event Coordinator 4','#023'],['Panutri','Event Coordinator 5','#024'],
-      ['Pitchsinee','Event Coordinator 6','#025'],['Khatisak','Archivist 1','#026'],
-      ['Pichalee','Archivist 2','#027']
+      ['Inthanon','Event Coordinator 2','#021'],['Vichanan','Event Coordinator 3','#022'],['Panutri','Event Coordinator 4','#023'],
+      ['Pitchsinee','Event Coordinator 5','#024'],['Khatisak','Archivist 1','#025'],
+      ['Pichalee','Archivist 2','#026']
     ];
-    const photoMap={'Mark Jayson':'Mark_Jayson_Escueta_nobg.jpg','Seoeun':'Seoeun_Go_nobg.jpg','Weerapatra':'Weerapatra_Silapichit_nobg.jpg','Prae':'Prae_Kiatsunthorn_nobg.jpg','Pannawit':'Pannawit_Chancharoensuk_nobg.jpg','Rian':'Rian_Elysha_Laude_nobg.jpg','Warinpabha':'Warinpabha_Piroonnet_nobg.jpg','Rabani':'Rabani_Khurana_nobg.jpg','Perin':'Perin_Cig_nobg.jpg','Mark':'Mark_Raul_Albuquerque_nobg.jpg','Julie':'Julie_Lusombat_Bendix_Jensen_nobg.jpg','Jirushchaya':'Jirushchaya_Klongkitroj_nobg.jpg','Karen':'Karen_Matsuyama_nobg.jpg','Poonyawee':'Poonyawee_Jarasyingdamrong_nobg.jpg','Ariyapas':'Ariyapas_Buakant_nobg.jpg','Hyojoo':'Hyo_Joo_Oh_nobg.jpg','Valerie':'Valerie_Arissa_Kristianto_nobg.jpg','Pirinyanan':'Pirinyanan_Supatanavanichakul_nobg.jpg','Krit':'Krit_Kittiphakornpong_nobg.jpg','Inthanon':'Inthanon_Sivasri_nobg.jpg','Aggeliki':'Aggeliki_Prassas_nobg.jpg','Vichanan':'Vichanan_Dilokwanich_nobg.jpg','Pitchsinee':'Pitchsinee_Kulawongvanich_nobg.jpg','Khatisak':'Khatisak_nobg.jpg'};
+    const photoMap={'Mark Jayson':'Mark_Jayson_Escueta_nobg.jpg','Seoeun':'Seoeun_Go_nobg.jpg','Weerapatra':'Weerapatra_Silapichit_nobg.jpg','Prae':'Prae_Kiatsunthorn_nobg.jpg','Pannawit':'Pannawit_Chancharoensuk_nobg.jpg','Rian':'Rian_Elysha_Laude_nobg.jpg','Warinpabha':'Warinpabha_Piroonnet_nobg.jpg','Rabani':'Rabani_Khurana_nobg.jpg','Perin':'Perin_Cig_nobg.jpg','Mark':'Mark_Raul_Albuquerque_nobg.jpg','Julie':'Julie_Lusombat_Bendix_Jensen_nobg.jpg','Jirushchaya':'Jirushchaya_Klongkitroj_nobg.jpg','Karen':'Karen_Matsuyama_nobg.jpg','Poonyawee':'Poonyawee_Jarasyingdamrong_nobg.jpg','Ariyapas':'Ariyapas_Buakant_nobg.jpg','Hyojoo':'Hyo_Joo_Oh_nobg.jpg','Valerie':'Valerie_Arissa_Kristianto_nobg.jpg','Pirinyanan':'Pirinyanan_Supatanavanichakul_nobg.jpg','Krit':'Krit_Kittiphakornpong_nobg.jpg','Inthanon':'Inthanon_Sivasri_nobg.jpg','Vichanan':'Vichanan_Dilokwanich_nobg.jpg','Pitchsinee':'Pitchsinee_Kulawongvanich_nobg.jpg','Khatisak':'Khatisak_nobg.jpg'};
     function officerPhoto(n){const f=photoMap[n];if(f)return '<img src="'+(f.startsWith("data:")?f:"images/"+f)+'" style="width:100%;height:100%;object-fit:cover;display:block" loading="lazy" alt="'+n+'" onerror="this.parentElement.innerHTML=\'<span class=ini>\'+n.split(\' \').map(w=>w[0]).join(\'\').toUpperCase().slice(0,2)+\'</span>\';">';const ini=n.split(' ').map(w=>w[0]).join('').toUpperCase().slice(0,2);return '<span class="ini">'+ini+'</span>';}
     document.getElementById('oGrid').innerHTML=all.map(([n,r,num])=>`<div class="oc"><div class="op"><div class="oph">${officerPhoto(n)}</div><div class="ob">${num}</div></div><div class="on">${n}</div><div class="or">${r}</div></div>`).join('');
 
